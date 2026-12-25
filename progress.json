@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:00:43.679Z",
+  "generated_at": "2026-12-25T14:00:56.736Z",
   "items": {
     "problem:902": {
       "kind": "problem",
@@ -102,6 +102,19 @@
       "path": "problems/0200-implement-rmsprop-optimizer",
       "first_solved_at": "2026-12-25T14:00:02.266Z",
       "last_pushed_at": "2026-12-25T14:00:02.266Z",
+      "language": "python",
+      "lines": 18
+    },
+    "problem:87": {
+      "kind": "problem",
+      "id": "87",
+      "title": "Adam Optimizer",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/87",
+      "path": "problems/0087-adam-optimizer",
+      "first_solved_at": "2026-12-25T14:00:15.335Z",
+      "last_pushed_at": "2026-12-25T14:00:15.335Z",
       "language": "python",
       "lines": 18
     }
