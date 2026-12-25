@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:52:59.166Z",
+  "generated_at": "2026-12-25T13:53:44.714Z",
   "items": {
     "problem:902": {
       "kind": "problem",
@@ -52,6 +52,19 @@
       "last_pushed_at": "2026-12-25T13:52:17.582Z",
       "language": "python",
       "lines": 24
+    },
+    "problem:98": {
+      "kind": "problem",
+      "id": "98",
+      "title": "Implement PReLU Forward and Backward Pass",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/98",
+      "path": "problems/0098-implement-prelu-forward-and-backward-pass",
+      "first_solved_at": "2026-12-25T13:53:02.613Z",
+      "last_pushed_at": "2026-12-25T13:53:02.613Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }

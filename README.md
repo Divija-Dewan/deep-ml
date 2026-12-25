@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**4** solved · 4 problems · 0 labs · 0 math · 0 intuition
+**5** solved · 5 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -16,6 +16,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Backpropagate Through the Batch Normalizing Transform](https://www.deep-ml.com/problems/2445) | medium | 2026-12-25 | [solution](problems/2445-backpropagate-through-the-batch-normalizing-transform) |
 | [Dropout Layer](https://www.deep-ml.com/problems/151) | medium | 2026-12-25 | [solution](problems/0151-dropout-layer) |
 | [Implement BatchNorm2d from Scratch (training mode)](https://www.deep-ml.com/problems/902) | medium | 2026-12-25 | [solution](problems/0902-implement-batchnorm2d-from-scratch-training-mode) |
+| [Implement PReLU Forward and Backward Pass](https://www.deep-ml.com/problems/98) | medium | 2026-12-25 | [solution](problems/0098-implement-prelu-forward-and-backward-pass) |
 
 ---
 
