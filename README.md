@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**10** solved · 10 problems · 0 labs · 0 math · 0 intuition
+**11** solved · 10 problems · 1 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -22,6 +22,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement RMSProp Optimizer](https://www.deep-ml.com/problems/200) | medium | 2026-12-25 | [solution](problems/0200-implement-rmsprop-optimizer) |
 | [Muon Optimizer Update with Newton-Schulz Iteration](https://www.deep-ml.com/problems/172) | medium | 2026-12-25 | [solution](problems/0172-muon-optimizer-update-with-newton-schulz-iteration) |
 | [SGD with Momentum Step](https://www.deep-ml.com/problems/1235) | medium | 2026-12-25 | [solution](problems/1235-sgd-with-momentum-step) |
+
+## Labs
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [MNIST: Pytorch DataLoader](https://www.deep-ml.com/labs/1) | medium | 2026-12-25 | [solution](labs/0001-mnist-pytorch-dataloader) |
 
 ---
 
